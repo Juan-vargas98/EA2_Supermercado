@@ -78,10 +78,10 @@ git init
 git add .
 git commit -m "EA2 - Simulación"
 git branch -M main
-git remote add origin https://github.com/TU-USUARIO/EA2_Supermercado.git
+git remote add origin https://github.com/Juan-vargas98/EA2_Supermercado
 git push -u origin main
 
 ---
 
 ## ✔ Autor
-Tu Nombre
+Juan Ignacio Vargas Ortiz 
